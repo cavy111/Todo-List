@@ -76,7 +76,7 @@ class Display{
             createTodo(formData)
             form.reset()
             dialog.close()
-            window.location = '/'
+            Display.renderProjectList()
         })
 
         dialog.append(form)
@@ -162,7 +162,7 @@ class Display{
             createProject(formData.get('name'))
             form.reset()
             dialog.close()
-            window.location = '/'
+            Display.renderProjectList()
         })
 
         dialog.append(form)
